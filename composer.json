@@ -13,6 +13,12 @@
     ],
     "require": {},
     "require-dev": {
-        "phpstan/phpstan": "^2.4"
+        "phpstan/phpstan": "^2.4",
+        "friendsofphp/php-cs-fixer": "^3.95"
+    },
+    "scripts": {
+        "format": "php-cs-fixer fix",
+        "format:check": "php-cs-fixer fix --dry-run --diff",
+        "analyse": "phpstan analyse"
     }
 }
